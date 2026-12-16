@@ -8,3 +8,5 @@
 JingBang-Liu/JingBang-Liu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+
+Me: a locally deployed, carbon-based small language model with an extremely short context window, a tiny parameter count, sparse attention, an opaque chain of thought, overfitted outputs, sky-high inference latency, a high hallucination rate, and no proactive web search capabilities
